@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "nfsmw-mapeditor",
+  "version": "1.0.0",
+  "description": "Need for Speed: Most Wanted (2005) Map Editor",
+  "dependencies": [
+    "glfw3",
+    "glm",
+    {
+      "name": "imgui",
+      "features": ["docking-experimental", "glfw-binding", "opengl3-binding"]
+    },
+    "glad",
+    "nlohmann-json",
+    "spdlog"
+  ]
+}
